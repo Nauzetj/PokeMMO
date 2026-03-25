@@ -1,0 +1,202 @@
+{
+    "Kanto": [
+        {
+            "name": "Roca",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/3/39/latest/20180812014627/Medalla_Roca.png/70px-Medalla_Roca.png"
+        },
+        {
+            "name": "Roca",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/3/39/latest/20180812014627/Medalla_Roca.png/70px-Medalla_Roca.png"
+        },
+        {
+            "name": "Cascada",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/6/60/latest/20180812013531/Medalla_Cascada.png/55px-Medalla_Cascada.png"
+        },
+        {
+            "name": "Trueno",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/e6/latest/20180812014833/Medalla_Trueno.png/70px-Medalla_Trueno.png"
+        },
+        {
+            "name": "Trueno",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/e6/latest/20180812014833/Medalla_Trueno.png/70px-Medalla_Trueno.png"
+        },
+        {
+            "name": "Arcoíris",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/09/latest/20180812034547/Medalla_Arco%C3%ADris.png/70px-Medalla_Arco%C3%ADris.png"
+        },
+        {
+            "name": "Alma",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/c/c5/latest/20180812035225/Medalla_Alma.png/70px-Medalla_Alma.png"
+        },
+        {
+            "name": "Alma",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/c/c5/latest/20180812035225/Medalla_Alma.png/70px-Medalla_Alma.png"
+        },
+        {
+            "name": "Pantano",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/c/c2/latest/20180812035607/Medalla_Pantano.png/70px-Medalla_Pantano.png"
+        },
+        {
+            "name": "Volcán",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/9/93/latest/20180812035749/Medalla_Volc%C3%A1n.png/70px-Medalla_Volc%C3%A1n.png"
+        },
+        {
+            "name": "Volcán",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/9/93/latest/20180812035749/Medalla_Volc%C3%A1n.png/70px-Medalla_Volc%C3%A1n.png"
+        },
+        {
+            "name": "Tierra",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/1/16/latest/20180812035006/Medalla_Tierra.png/85px-Medalla_Tierra.png"
+        }
+    ],
+    "Johto": [
+        {
+            "name": "Céfiro",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/ee/latest/20070909112251/Medalla_C%C3%A9firo.png/70px-Medalla_C%C3%A9firo.png"
+        },
+        {
+            "name": "Céfiro",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/ee/latest/20070909112251/Medalla_C%C3%A9firo.png/70px-Medalla_C%C3%A9firo.png"
+        },
+        {
+            "name": "Colmena",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/ee/latest/20070909112556/Medalla_Colmena.png/70px-Medalla_Colmena.png"
+        },
+        {
+            "name": "Planicie",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/8/8d/latest/20090124182916/Medalla_Planicie.png/70px-Medalla_Planicie.png"
+        },
+        {
+            "name": "Planicie",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/8/8d/latest/20090124182916/Medalla_Planicie.png/70px-Medalla_Planicie.png"
+        },
+        {
+            "name": "Niebla",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/c/c2/latest/20070909112820/Medalla_Niebla.png/70px-Medalla_Niebla.png"
+        },
+        {
+            "name": "Tormenta",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/2/2d/latest/20070909112900/Medalla_Tormenta.png/70px-Medalla_Tormenta.png"
+        },
+        {
+            "name": "Tormenta",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/2/2d/latest/20070909112900/Medalla_Tormenta.png/70px-Medalla_Tormenta.png"
+        },
+        {
+            "name": "Mineral",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/6/6a/latest/20070909112954/Medalla_Mineral.png/70px-Medalla_Mineral.png"
+        },
+        {
+            "name": "Glaciar",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/f/f8/latest/20070909113044/Medalla_Glaciar.png/70px-Medalla_Glaciar.png"
+        },
+        {
+            "name": "Glaciar",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/f/f8/latest/20070909113044/Medalla_Glaciar.png/70px-Medalla_Glaciar.png"
+        },
+        {
+            "name": "Dragón",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/4/4d/latest/20070909113209/Medalla_Drag%C3%B3n.png/70px-Medalla_Drag%C3%B3n.png"
+        }
+    ],
+    "Hoenn": [
+        {
+            "name": "Piedra",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/f/ff/latest/20140714195114/Medalla_Piedra.png/70px-Medalla_Piedra.png"
+        },
+        {
+            "name": "Piedra",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/f/ff/latest/20140714195114/Medalla_Piedra.png/70px-Medalla_Piedra.png"
+        },
+        {
+            "name": "Puño",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/8/85/latest/20140714200249/Medalla_Pu%C3%B1o.png/70px-Medalla_Pu%C3%B1o.png"
+        },
+        {
+            "name": "Dinamo",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/1/18/latest/20140714195609/Medalla_Dinamo.png/70px-Medalla_Dinamo.png"
+        },
+        {
+            "name": "Dinamo",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/1/18/latest/20140714195609/Medalla_Dinamo.png/70px-Medalla_Dinamo.png"
+        },
+        {
+            "name": "Calor",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/5/5c/latest/20140714194523/Medalla_Calor.png/70px-Medalla_Calor.png"
+        },
+        {
+            "name": "Equilibrio",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/e7/latest/20140714195342/Medalla_Equilibrio.png/70px-Medalla_Equilibrio.png"
+        },
+        {
+            "name": "Equilibrio",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/e7/latest/20140714195342/Medalla_Equilibrio.png/70px-Medalla_Equilibrio.png"
+        },
+        {
+            "name": "Pluma",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/b/b3/latest/20141123204133/Medalla_Pluma.png/70px-Medalla_Pluma.png"
+        },
+        {
+            "name": "Mente",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/a/a0/latest/20141123204057/Medalla_Mente.png/70px-Medalla_Mente.png"
+        },
+        {
+            "name": "Mente",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/a/a0/latest/20141123204057/Medalla_Mente.png/70px-Medalla_Mente.png"
+        },
+        {
+            "name": "Lluvia",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/4/47/latest/20141123203757/Medalla_Lluvia.png/70px-Medalla_Lluvia.png"
+        }
+    ],
+    "Sinnoh": [
+        {
+            "name": "Lignito",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/0b/latest/20140218004352/Medalla_Lignito.png/70px-Medalla_Lignito.png"
+        },
+        {
+            "name": "Lignito",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/0b/latest/20140218004352/Medalla_Lignito.png/70px-Medalla_Lignito.png"
+        },
+        {
+            "name": "Bosque",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/7/75/latest/20090913184353/Medalla_Bosque.png/70px-Medalla_Bosque.png"
+        },
+        {
+            "name": "Adoquín",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/a/a5/latest/20090913184422/Medalla_Adoqu%C3%ADn.png/70px-Medalla_Adoqu%C3%ADn.png"
+        },
+        {
+            "name": "Adoquín",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/a/a5/latest/20090913184422/Medalla_Adoqu%C3%ADn.png/70px-Medalla_Adoqu%C3%ADn.png"
+        },
+        {
+            "name": "Ciénaga",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/7/73/latest/20090913184439/Medalla_Ci%C3%A9naga.png/70px-Medalla_Ci%C3%A9naga.png"
+        },
+        {
+            "name": "Reliquia",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/e2/latest/20090913184435/Medalla_Reliquia.png/70px-Medalla_Reliquia.png"
+        },
+        {
+            "name": "Reliquia",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/e/e2/latest/20090913184435/Medalla_Reliquia.png/70px-Medalla_Reliquia.png"
+        },
+        {
+            "name": "Mina",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/7/7c/latest/20090913184450/Medalla_Mina.png/70px-Medalla_Mina.png"
+        },
+        {
+            "name": "Carámbano",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/06/latest/20090913184349/Medalla_Car%C3%A1mbano.png/70px-Medalla_Car%C3%A1mbano.png"
+        },
+        {
+            "name": "Carámbano",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/0/06/latest/20090913184349/Medalla_Car%C3%A1mbano.png/70px-Medalla_Car%C3%A1mbano.png"
+        },
+        {
+            "name": "Faro",
+            "image": "https://images.wikidexcdn.net/mwuploads/wikidex/thumb/7/7b/latest/20140225235114/Medalla_Faro.png/70px-Medalla_Faro.png"
+        }
+    ]
+}
